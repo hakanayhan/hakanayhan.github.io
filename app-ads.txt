@@ -242,3 +242,8 @@ media.net, 8CU5L226O, RESELLER
 pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
 sharethrough.com, SniqCOMC, RESELLER, d53b998a7bd4ecd2
 media.net, 8CAXEGFDP, RESELLER
+undertone.com, 4325, RESELLER
+start.io, 131192070, RESELLER
+playdigo.com, 1965, RESELLER
+monetrix.ai, 10761, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
